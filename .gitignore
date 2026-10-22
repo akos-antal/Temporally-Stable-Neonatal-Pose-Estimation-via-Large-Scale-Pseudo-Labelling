@@ -1,0 +1,7 @@
+data/
+checkpoints/
+work_dirs/
+results/
+clips/
+__pycache__/
+*.pyc
