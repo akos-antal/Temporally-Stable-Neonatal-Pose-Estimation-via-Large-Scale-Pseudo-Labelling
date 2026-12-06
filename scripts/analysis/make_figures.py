@@ -1,9 +1,9 @@
-"""Figures 2 (spatial accuracy) and 3 (temporal stability and amount of pseudo-labelled data).
+"""Figures 3 (spatial accuracy) and 4 (temporal stability and amount of pseudo-labelled data).
 
 Inputs: results/spatial/ap_ci.csv (full_metrics.py) and results/statistics/all_tests.csv (statistics.py).
 Style (Scientific Reports): Arial 7 pt, lines >= 1 pt, Okabe-Ito colours plus hatching / marker shape, 180 mm wide;
 vector PDF with embedded TrueType fonts and 600 dpi TIFF (LZW).
-Outputs: <out>/fig2_spatial.{pdf,tiff}, <out>/fig3_temporal.{pdf,tiff}
+Outputs: <out>/fig3_spatial.{pdf,tiff}, <out>/fig4_temporal.{pdf,tiff}
 
 Usage: python scripts/analysis/make_figures.py --results results --out results/figures
 """
@@ -124,7 +124,7 @@ def figure2(CI, T, out):
     cb.set_ticks(ticks)
     cb.ax.set_yticklabels([f'{t:+.2f}'.replace('-', '−') if t else '0' for t in ticks])
     panel_label(axh, 'b', -0.33, 1.1)
-    save(fig, out, 'fig2_spatial')
+    save(fig, out, 'fig3_spatial')
 
 
 def figure3(CI, T, out):
@@ -181,7 +181,7 @@ def figure3(CI, T, out):
     axc.set_ylabel('Change in MPJVE (%)')
     panel_label(axb, 'b', -0.3, 1.1)
     panel_label(axc, 'c', -0.3, 1.1)
-    save(fig, out, 'fig3_temporal')
+    save(fig, out, 'fig4_temporal')
 
 
 if __name__ == '__main__':

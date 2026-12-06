@@ -1,4 +1,4 @@
-"""All spatial metrics of every evaluated model (Supplementary Tables S2-S7, S10) and per-model AP CIs (Figure 2a, 3b).
+"""All spatial metrics of every evaluated model (Supplementary Tables S2-S7, S19) and per-model AP CIs (Figures 3a, 4b).
 
 For every model in <eval-root> and every split: COCO AP, AP .5, AP .75, AR, and PCK@0.1/0.2/0.5 (normalised by the
 larger side of the GT box; mean over keypoint types, as MMPose's PCKAccuracy). Ground truth from the annotation

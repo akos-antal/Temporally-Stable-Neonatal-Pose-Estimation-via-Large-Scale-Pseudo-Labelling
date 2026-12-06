@@ -141,11 +141,6 @@ if has temporal; then  # clip lists: clips/sleep_clips.csv (select_sleep_clips.p
         --keypoints $WORK/temporal/sleep/keypoints --out $RESULTS/temporal/interpolation_sensitivity
     python scripts/temporal/swap_analysis.py --clips clips/sleep_clips.csv --keypoints $WORK/temporal/sleep/keypoints \
         --out $RESULTS/temporal/swaps
-    if head -1 clips/sleep_clips.csv | grep -q posture; then  # posture labels (optional column of the clip list)
-        python scripts/temporal/posture_analysis.py --clips clips/sleep_clips.csv \
-            --per-clip $RESULTS/temporal/sleep_per_clip.csv \
-            --confidence $RESULTS/temporal/interpolation_sensitivity/per_clip.csv --out $RESULTS/temporal/posture
-    fi
 fi
 
 if has statistics; then

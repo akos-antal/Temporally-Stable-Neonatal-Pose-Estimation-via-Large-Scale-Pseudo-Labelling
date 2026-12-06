@@ -1,4 +1,4 @@
-"""Per-joint velocity and frame-to-frame left/right identity swaps in the sleep-state clips (Supplementary Table S19).
+"""Per-joint velocity and frame-to-frame left/right identity swaps in the sleep-state clips (Supplementary Table S14).
 
 Same preprocessing and normalisation as the temporal metrics (confidence 0.4 + linear interpolation, median torso
 length, % torso length per frame).
